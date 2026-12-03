@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": 27,
+      "date": "2026-12-03",
+      "title": "Ash Radhakrishnan Selected for the ICS 2027 Junior Program Committee",
+      "description": "Ash Radhakrishnan has been selected to serve on the inaugural Junior Program Committee (JPC) for the International Conference on Supercomputing (ICS) 2027.",
+      "tag": "Award",
+      "link": null,
+      "author": "SAI Lab",
+      "body": "<p><a href=\"https://www.linkedin.com/in/radhakrishnan97/\" target=\"_blank\" rel=\"noopener noreferrer\">Ash Radhakrishnan</a> has been selected to serve on the inaugural Junior Program Committee (JPC) for the International Conference on Supercomputing (ICS) 2027. The JPC is a competitive initiative designed to train the next generation of high-performance computing (HPC) reviewers by engaging early-career researchers in the peer-review process alongside senior experts in the field.</p><p>As a Junior PC member, Ash will contribute to paper reviews and technical discussions, gaining firsthand experience with the conference evaluation process while supporting one of the premier international venues in computing systems and HPC research.</p>",
+      "media": [],
+      "members": [
+        {
+          "name": "Ash Radhakrishnan",
+          "profileUrl": "https://www.linkedin.com/in/radhakrishnan97/"
+        }
+      ]
+    },
+    {
       "id": 26,
       "title": "High School Students Build AI Models for Crop Disease Detection at High School I/O",
       "description": "Around 30 high school students used ICICLE’s No-Code Workflow Studio and Ohio Supercomputer Center resources to build models that find and classify diseases on apple leaves in an eight-hour challenge at High School I/O.",
